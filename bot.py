@@ -3,7 +3,7 @@ from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 import requests
 from bs4 import BeautifulSoup
 
-bot = telebot.TeleBot("ТОКЕН_ОТ_BOTFATHER")  # Получи у @BotFather
+bot = telebot.TeleBot("8451655090:AAE4jFi9LoZieRjCGnfyUEBiq6yTXQwsME8")  # Получи у @BotFather
 
 @bot.message_handler(commands=['start'])
 def start(message):
